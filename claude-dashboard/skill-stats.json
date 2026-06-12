@@ -1,0 +1,227 @@
+{
+  "lastUpdated": "2026-06-02T12:00:00Z",
+  "totalUses": 156,
+  "skills": {
+    "agent-browser": {
+      "name": "agent-browser",
+      "category": "浏览器与自动化",
+      "uses": 45,
+      "lastUsed": "2026-06-02T11:30:00Z",
+      "firstUsed": "2026-06-01T10:00:00Z",
+      "avgDailyUses": 22.5,
+      "description": "浏览器自动化 CLI"
+    },
+    "bilibili-subtitle": {
+      "name": "bilibili-subtitle",
+      "category": "浏览器与自动化",
+      "uses": 8,
+      "lastUsed": "2026-06-02T10:15:00Z",
+      "firstUsed": "2026-06-02T09:00:00Z",
+      "avgDailyUses": 8.0,
+      "description": "B站字幕提取"
+    },
+    "deep-research": {
+      "name": "deep-research",
+      "category": "研究与发展",
+      "uses": 12,
+      "lastUsed": "2026-06-01T16:45:00Z",
+      "firstUsed": "2026-06-01T08:00:00Z",
+      "avgDailyUses": 12.0,
+      "description": "深度研究"
+    },
+    "brainstorming": {
+      "name": "brainstorming",
+      "category": "研究与发展",
+      "uses": 15,
+      "lastUsed": "2026-06-02T09:30:00Z",
+      "firstUsed": "2026-06-01T11:00:00Z",
+      "avgDailyUses": 7.5,
+      "description": "头脑风暴"
+    },
+    "writing-plans": {
+      "name": "writing-plans",
+      "category": "研究与发展",
+      "uses": 10,
+      "lastUsed": "2026-06-01T14:20:00Z",
+      "firstUsed": "2026-06-01T09:00:00Z",
+      "avgDailyUses": 10.0,
+      "description": "编写计划"
+    },
+    "planning-with-files": {
+      "name": "planning-with-files",
+      "category": "研究与发展",
+      "uses": 6,
+      "lastUsed": "2026-06-02T08:00:00Z",
+      "firstUsed": "2026-06-02T08:00:00Z",
+      "avgDailyUses": 6.0,
+      "description": "文件规划"
+    },
+    "code-review": {
+      "name": "code-review",
+      "category": "开发与调试",
+      "uses": 18,
+      "lastUsed": "2026-06-02T11:00:00Z",
+      "firstUsed": "2026-06-01T10:30:00Z",
+      "avgDailyUses": 9.0,
+      "description": "代码审查"
+    },
+    "simplify": {
+      "name": "simplify",
+      "category": "开发与调试",
+      "uses": 5,
+      "lastUsed": "2026-06-01T15:30:00Z",
+      "firstUsed": "2026-06-01T15:30:00Z",
+      "avgDailyUses": 5.0,
+      "description": "代码简化"
+    },
+    "verify": {
+      "name": "verify",
+      "category": "开发与调试",
+      "uses": 7,
+      "lastUsed": "2026-06-01T17:00:00Z",
+      "firstUsed": "2026-06-01T13:00:00Z",
+      "avgDailyUses": 7.0,
+      "description": "验证更改"
+    },
+    "systematic-debugging": {
+      "name": "systematic-debugging",
+      "category": "开发与调试",
+      "uses": 3,
+      "lastUsed": "2026-06-01T12:00:00Z",
+      "firstUsed": "2026-06-01T12:00:00Z",
+      "avgDailyUses": 3.0,
+      "description": "系统调试"
+    },
+    "test-driven-development": {
+      "name": "test-driven-development",
+      "category": "开发与调试",
+      "uses": 2,
+      "lastUsed": "2026-06-01T11:00:00Z",
+      "firstUsed": "2026-06-01T11:00:00Z",
+      "avgDailyUses": 2.0,
+      "description": "TDD"
+    },
+    "milvus": {
+      "name": "milvus",
+      "category": "数据处理",
+      "uses": 8,
+      "lastUsed": "2026-06-02T11:45:00Z",
+      "firstUsed": "2026-06-02T10:00:00Z",
+      "avgDailyUses": 8.0,
+      "description": "向量数据库"
+    },
+    "rss-digest": {
+      "name": "rss-digest",
+      "category": "数据处理",
+      "uses": 4,
+      "lastUsed": "2026-06-02T10:30:00Z",
+      "firstUsed": "2026-06-02T10:00:00Z",
+      "avgDailyUses": 4.0,
+      "description": "RSS摘要"
+    },
+    "herald": {
+      "name": "herald",
+      "category": "数据处理",
+      "uses": 2,
+      "lastUsed": "2026-06-02T09:00:00Z",
+      "firstUsed": "2026-06-02T09:00:00Z",
+      "avgDailyUses": 2.0,
+      "description": "通知系统"
+    },
+    "dispatching-parallel-agents": {
+      "name": "dispatching-parallel-agents",
+      "category": "工作流",
+      "uses": 6,
+      "lastUsed": "2026-06-01T16:00:00Z",
+      "firstUsed": "2026-06-01T14:00:00Z",
+      "avgDailyUses": 6.0,
+      "description": "并行代理"
+    },
+    "subagent-driven-development": {
+      "name": "subagent-driven-development",
+      "category": "工作流",
+      "uses": 4,
+      "lastUsed": "2026-06-01T15:00:00Z",
+      "firstUsed": "2026-06-01T13:00:00Z",
+      "avgDailyUses": 4.0,
+      "description": "子代理开发"
+    },
+    "executing-plans": {
+      "name": "executing-plans",
+      "category": "工作流",
+      "uses": 3,
+      "lastUsed": "2026-06-01T14:30:00Z",
+      "firstUsed": "2026-06-01T11:00:00Z",
+      "avgDailyUses": 3.0,
+      "description": "执行计划"
+    },
+    "finishing-a-development-branch": {
+      "name": "finishing-a-development-branch",
+      "category": "工作流",
+      "uses": 1,
+      "lastUsed": "2026-06-01T10:00:00Z",
+      "firstUsed": "2026-06-01T10:00:00Z",
+      "avgDailyUses": 1.0,
+      "description": "完成分支"
+    },
+    "verification-before-completion": {
+      "name": "verification-before-completion",
+      "category": "工作流",
+      "uses": 2,
+      "lastUsed": "2026-06-01T09:30:00Z",
+      "firstUsed": "2026-06-01T09:00:00Z",
+      "avgDailyUses": 2.0,
+      "description": "完成前验证"
+    },
+    "requesting-code-review": {
+      "name": "requesting-code-review",
+      "category": "代码审查",
+      "uses": 3,
+      "lastUsed": "2026-06-01T16:30:00Z",
+      "firstUsed": "2026-06-01T15:00:00Z",
+      "avgDailyUses": 3.0,
+      "description": "请求审查"
+    },
+    "receiving-code-review": {
+      "name": "receiving-code-review",
+      "category": "代码审查",
+      "uses": 2,
+      "lastUsed": "2026-06-01T17:30:00Z",
+      "firstUsed": "2026-06-01T16:00:00Z",
+      "avgDailyUses": 2.0,
+      "description": "接收审查"
+    },
+    "using-git-worktrees": {
+      "name": "using-git-worktrees",
+      "category": "Git 工作流",
+      "uses": 5,
+      "lastUsed": "2026-06-02T08:30:00Z",
+      "firstUsed": "2026-06-01T09:30:00Z",
+      "avgDailyUses": 2.5,
+      "description": "Git工作树"
+    },
+    "find-skills": {
+      "name": "find-skills",
+      "category": "工具",
+      "uses": 15,
+      "lastUsed": "2026-06-02T11:20:00Z",
+      "firstUsed": "2026-06-01T08:00:00Z",
+      "avgDailyUses": 7.5,
+      "description": "查找 Skills"
+    }
+  },
+  "categories": {
+    "浏览器与自动化": { "totalUses": 53, "skillCount": 2 },
+    "研究与发展": { "totalUses": 43, "skillCount": 4 },
+    "开发与调试": { "totalUses": 35, "skillCount": 5 },
+    "数据处理": { "totalUses": 14, "skillCount": 3 },
+    "工作流": { "totalUses": 16, "skillCount": 5 },
+    "代码审查": { "totalUses": 5, "skillCount": 2 },
+    "Git 工作流": { "totalUses": 5, "skillCount": 1 },
+    "工具": { "totalUses": 15, "skillCount": 1 }
+  },
+  "dailyStats": [
+    { "date": "2026-06-01", "uses": 89 },
+    { "date": "2026-06-02", "uses": 67 }
+  ]
+}
